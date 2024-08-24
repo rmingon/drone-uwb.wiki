@@ -1,0 +1,1 @@
+Drone use external ESC for use motor really more powerfull but more expensive and heavy
